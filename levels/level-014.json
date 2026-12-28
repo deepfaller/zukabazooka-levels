@@ -1,0 +1,27 @@
+{
+  "name": "Extra level for auto",
+  "width": 960,
+  "startX": 64,
+  "finishX": 928,
+  "platforms": [
+    {
+      "x": 0,
+      "y": 416,
+      "w": 1168,
+      "h": 128
+    },
+    {
+      "x": 496,
+      "y": 320,
+      "w": 176,
+      "h": 112
+    }
+  ],
+  "ceilings": [],
+  "hazards": [],
+  "coins": [],
+  "switches": [],
+  "doors": [],
+  "enemies": [],
+  "hint": "New level — edit this challenge."
+}
