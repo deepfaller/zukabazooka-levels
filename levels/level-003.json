@@ -1,0 +1,153 @@
+{
+  "name": "Devil's wish",
+  "width": 1024,
+  "startX": 64,
+  "finishX": 992,
+  "platforms": [
+    {
+      "x": 0,
+      "y": 416,
+      "w": 1024,
+      "h": 128
+    },
+    {
+      "x": 224,
+      "y": 368,
+      "w": 176,
+      "h": 48
+    }
+  ],
+  "ceilings": [
+    {
+      "x": 400,
+      "y": 0,
+      "w": 320,
+      "h": 272
+    }
+  ],
+  "hazards": [
+    {
+      "x": 400,
+      "y": 272,
+      "w": 320,
+      "h": 32,
+      "flip": true
+    },
+    {
+      "x": 400,
+      "y": 384,
+      "w": 160,
+      "h": 32,
+      "id": "switch1"
+    }
+  ],
+  "coins": [
+    {
+      "x": 528,
+      "y": 368
+    },
+    {
+      "x": 720,
+      "y": 368
+    },
+    {
+      "x": 880,
+      "y": 288
+    }
+  ],
+  "switches": [
+    {
+      "x": 400,
+      "y": 208,
+      "r": 16,
+      "id": "switch1",
+      "activated": false
+    }
+  ],
+  "doors": [],
+  "enemies": [
+    {
+      "x": 288,
+      "y": 352,
+      "r": 14,
+      "kind": "pop",
+      "alive": true,
+      "scored": false,
+      "vel": -57,
+      "minX": 224,
+      "maxX": 352
+    },
+    {
+      "x": 640,
+      "y": 400,
+      "r": 14,
+      "kind": "pop",
+      "alive": true,
+      "scored": false,
+      "vel": -57,
+      "minX": 576,
+      "maxX": 704
+    },
+    {
+      "x": 800,
+      "y": 400,
+      "r": 14,
+      "kind": "pop",
+      "alive": true,
+      "scored": false,
+      "vel": -57,
+      "minX": 736,
+      "maxX": 864
+    }
+  ],
+  "hint": "New level — edit this challenge.",
+  "difficulty": "easy",
+  "inSurvival": true,
+  "autoPlay": true,
+  "autoPlayRun": {
+    "rev": "ca117771",
+    "physics": {
+      "grid": false,
+      "firmJump": true,
+      "flatShot": true
+    },
+    "inputs": [
+      [
+        7,
+        0
+      ],
+      [
+        35,
+        1
+      ],
+      [
+        77,
+        0
+      ],
+      [
+        91,
+        1
+      ],
+      [
+        105,
+        0
+      ],
+      [
+        252,
+        1
+      ],
+      [
+        258,
+        0
+      ],
+      [
+        355,
+        1
+      ],
+      [
+        383,
+        0
+      ]
+    ]
+  }
+}

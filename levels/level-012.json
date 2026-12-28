@@ -1,0 +1,28 @@
+{
+  "name": "level-999",
+  "width": 1920,
+  "startX": 64,
+  "finishX": 1888,
+  "platforms": [
+    {
+      "x": 0,
+      "y": 384,
+      "w": 2016,
+      "h": 240
+    },
+    {
+      "x": 1456,
+      "y": 384,
+      "w": 128,
+      "h": 80
+    }
+  ],
+  "ceilings": [],
+  "hazards": [],
+  "coins": [],
+  "switches": [],
+  "doors": [],
+  "enemies": [],
+  "hint": "New level — edit this challenge.",
+  "startY": 358
+}

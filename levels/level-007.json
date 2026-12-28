@@ -1,0 +1,89 @@
+{
+  "name": "mountin glory",
+  "width": 960,
+  "startX": 64,
+  "finishX": 928,
+  "platforms": [
+    {
+      "x": 0,
+      "y": 416,
+      "w": 480,
+      "h": 128
+    },
+    {
+      "x": 272,
+      "y": 368,
+      "w": 80,
+      "h": 48
+    },
+    {
+      "x": 480,
+      "y": 320,
+      "w": 112,
+      "h": 224
+    },
+    {
+      "x": 672,
+      "y": 256,
+      "w": 160,
+      "h": 288
+    },
+    {
+      "x": 832,
+      "y": 416,
+      "w": 144,
+      "h": 128
+    }
+  ],
+  "ceilings": [],
+  "hazards": [
+    {
+      "x": 352,
+      "y": 384,
+      "w": 128,
+      "h": 32
+    },
+    {
+      "x": 736,
+      "y": 224,
+      "w": 96,
+      "h": 32
+    }
+  ],
+  "coins": [],
+  "switches": [
+    {
+      "x": 576,
+      "y": 160,
+      "r": 16,
+      "id": "switch1",
+      "activated": false
+    }
+  ],
+  "doors": [
+    {
+      "x": 672,
+      "y": 64,
+      "w": 32,
+      "h": 192,
+      "id": "switch1",
+      "open": false
+    }
+  ],
+  "enemies": [
+    {
+      "x": 224,
+      "y": 400,
+      "r": 14,
+      "kind": "pop",
+      "alive": true,
+      "scored": false,
+      "vel": -57,
+      "minX": 160,
+      "maxX": 272
+    }
+  ],
+  "hint": "New level — edit this challenge.",
+  "difficulty": "easy",
+  "inSurvival": true
+}

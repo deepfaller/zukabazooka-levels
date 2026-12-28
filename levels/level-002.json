@@ -1,0 +1,161 @@
+{
+  "name": "Tutorial 01",
+  "width": 1920,
+  "startX": 64,
+  "finishX": 1888,
+  "platforms": [
+    {
+      "x": 0,
+      "y": 416,
+      "w": 384,
+      "h": 128
+    },
+    {
+      "x": 480,
+      "y": 416,
+      "w": 1536,
+      "h": 128
+    },
+    {
+      "x": 1168,
+      "y": 288,
+      "w": 304,
+      "h": 16
+    }
+  ],
+  "ceilings": [
+    {
+      "x": 304,
+      "y": 224,
+      "w": 256,
+      "h": 16
+    }
+  ],
+  "hazards": [
+    {
+      "x": 304,
+      "y": 240,
+      "w": 256,
+      "h": 32,
+      "flip": true
+    },
+    {
+      "x": 1056,
+      "y": 384,
+      "w": 128,
+      "h": 32
+    },
+    {
+      "x": 1472,
+      "y": 384,
+      "w": 416,
+      "h": 32,
+      "id": "switch2"
+    }
+  ],
+  "coins": [],
+  "switches": [
+    {
+      "x": 784,
+      "y": 304,
+      "r": 16,
+      "id": "switch1",
+      "activated": false,
+      "color": "purple"
+    },
+    {
+      "x": 1584,
+      "y": 208,
+      "r": 16,
+      "id": "switch2",
+      "activated": false,
+      "color": "green"
+    }
+  ],
+  "doors": [
+    {
+      "x": 928,
+      "y": 224,
+      "w": 32,
+      "h": 192,
+      "id": "switch1",
+      "open": false
+    },
+    {
+      "x": 1440,
+      "y": 192,
+      "w": 32,
+      "h": 96,
+      "id": "switch2",
+      "open": false
+    }
+  ],
+  "enemies": [],
+  "hint": "New level — edit this challenge.",
+  "difficulty": "easy",
+  "inSurvival": true,
+  "survivalFirst": true,
+  "autoPlay": true,
+  "autoPlayRun": {
+    "rev": "7edb8f79",
+    "physics": {
+      "grid": false,
+      "firmJump": true,
+      "flatShot": true
+    },
+    "inputs": [
+      [
+        6,
+        0
+      ],
+      [
+        148,
+        1
+      ],
+      [
+        152,
+        0
+      ],
+      [
+        245,
+        1
+      ],
+      [
+        250,
+        0
+      ],
+      [
+        296,
+        1
+      ],
+      [
+        307,
+        0
+      ],
+      [
+        473,
+        1
+      ],
+      [
+        518,
+        0
+      ],
+      [
+        578,
+        1
+      ],
+      [
+        581,
+        0
+      ],
+      [
+        596,
+        1
+      ],
+      [
+        601,
+        0
+      ]
+    ]
+  }
+}

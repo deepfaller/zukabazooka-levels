@@ -1,0 +1,137 @@
+{
+  "name": "stare case to fire",
+  "width": 960,
+  "startX": 48,
+  "finishX": 928,
+  "platforms": [
+    {
+      "x": 0,
+      "y": 416,
+      "w": 960,
+      "h": 128
+    }
+  ],
+  "ceilings": [
+    {
+      "x": 80,
+      "y": 0,
+      "w": 160,
+      "h": 256
+    },
+    {
+      "x": 560,
+      "y": 256,
+      "w": 208,
+      "h": 160
+    },
+    {
+      "x": 416,
+      "y": 320,
+      "w": 144,
+      "h": 96
+    }
+  ],
+  "hazards": [
+    {
+      "x": 80,
+      "y": 256,
+      "w": 160,
+      "h": 32,
+      "flip": true
+    },
+    {
+      "x": 768,
+      "y": 384,
+      "w": 160,
+      "h": 32
+    }
+  ],
+  "coins": [],
+  "switches": [],
+  "doors": [],
+  "enemies": [
+    {
+      "x": 608,
+      "y": 240,
+      "r": 14,
+      "kind": "pop",
+      "alive": true,
+      "scored": false,
+      "vel": -57,
+      "minX": 560,
+      "maxX": 768
+    },
+    {
+      "x": 224,
+      "y": 400,
+      "r": 14,
+      "kind": "pop",
+      "alive": true,
+      "scored": false,
+      "vel": -57,
+      "minX": 160,
+      "maxX": 416
+    },
+    {
+      "x": 480,
+      "y": 304,
+      "r": 14,
+      "kind": "pop",
+      "alive": true,
+      "scored": false,
+      "vel": -57,
+      "minX": 416,
+      "maxX": 560
+    }
+  ],
+  "hint": "New level — edit this challenge.",
+  "difficulty": "easy",
+  "inSurvival": true,
+  "autoPlay": true,
+  "autoPlayRun": {
+    "rev": "bec317c5",
+    "physics": {
+      "grid": false,
+      "firmJump": true,
+      "flatShot": true
+    },
+    "inputs": [
+      [
+        12,
+        0
+      ],
+      [
+        25,
+        1
+      ],
+      [
+        30,
+        0
+      ],
+      [
+        130,
+        1
+      ],
+      [
+        198,
+        0
+      ],
+      [
+        231,
+        1
+      ],
+      [
+        318,
+        0
+      ],
+      [
+        348,
+        1
+      ],
+      [
+        372,
+        0
+      ]
+    ]
+  }
+}

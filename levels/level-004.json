@@ -1,0 +1,146 @@
+{
+  "name": "Village",
+  "width": 1056,
+  "startX": 32,
+  "finishX": 1024,
+  "platforms": [
+    {
+      "x": 0,
+      "y": 416,
+      "w": 96,
+      "h": 128
+    },
+    {
+      "x": 880,
+      "y": 512,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 896,
+      "y": 416,
+      "w": 160,
+      "h": 128
+    },
+    {
+      "x": 704,
+      "y": 496,
+      "w": 192,
+      "h": 48
+    }
+  ],
+  "ceilings": [
+    {
+      "x": 448,
+      "y": -288,
+      "w": 32,
+      "h": 544
+    },
+    {
+      "x": 144,
+      "y": 528,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 96,
+      "y": 416,
+      "w": 608,
+      "h": 128
+    }
+  ],
+  "hazards": [
+    {
+      "x": 496,
+      "y": 384,
+      "w": 208,
+      "h": 32,
+      "id": "switch1"
+    },
+    {
+      "x": 240,
+      "y": 384,
+      "w": 192,
+      "h": 32
+    },
+    {
+      "x": 448,
+      "y": 256,
+      "w": 32,
+      "h": 32,
+      "flip": true
+    }
+  ],
+  "coins": [],
+  "switches": [
+    {
+      "x": 672,
+      "y": 288,
+      "r": 16,
+      "id": "switch1",
+      "activated": false
+    }
+  ],
+  "doors": [
+    {
+      "x": 896,
+      "y": 256,
+      "w": 16,
+      "h": 160,
+      "id": "switch1",
+      "open": false
+    }
+  ],
+  "enemies": [],
+  "hint": "New level — edit this challenge.",
+  "startY": 390,
+  "difficulty": "medium",
+  "inSurvival": true,
+  "autoPlay": true,
+  "autoPlayRun": {
+    "rev": "7e017322",
+    "physics": {
+      "grid": false,
+      "firmJump": true,
+      "flatShot": true
+    },
+    "inputs": [
+      [
+        6,
+        0
+      ],
+      [
+        88,
+        1
+      ],
+      [
+        167,
+        0
+      ],
+      [
+        218,
+        1
+      ],
+      [
+        233,
+        0
+      ],
+      [
+        277,
+        1
+      ],
+      [
+        288,
+        0
+      ],
+      [
+        392,
+        1
+      ],
+      [
+        416,
+        0
+      ]
+    ]
+  }
+}

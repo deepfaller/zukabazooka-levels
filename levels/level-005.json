@@ -1,0 +1,111 @@
+{
+  "name": "Spiketopia",
+  "width": 960,
+  "startX": 64,
+  "finishX": 928,
+  "platforms": [
+    {
+      "x": 0,
+      "y": 416,
+      "w": 960,
+      "h": 128
+    },
+    {
+      "x": 448,
+      "y": 368,
+      "w": 128,
+      "h": 48
+    },
+    {
+      "x": 240,
+      "y": 192,
+      "w": 144,
+      "h": 48
+    },
+    {
+      "x": 640,
+      "y": 192,
+      "w": 144,
+      "h": 48
+    }
+  ],
+  "ceilings": [],
+  "hazards": [
+    {
+      "x": 448,
+      "y": 336,
+      "w": 128,
+      "h": 32
+    },
+    {
+      "x": 240,
+      "y": 240,
+      "w": 144,
+      "h": 32,
+      "flip": true
+    },
+    {
+      "x": 640,
+      "y": 240,
+      "w": 144,
+      "h": 32,
+      "flip": true
+    }
+  ],
+  "coins": [
+    {
+      "x": 336,
+      "y": 400
+    },
+    {
+      "x": 400,
+      "y": 400
+    },
+    {
+      "x": 688,
+      "y": 400
+    },
+    {
+      "x": 816,
+      "y": 400
+    },
+    {
+      "x": 464,
+      "y": 304
+    },
+    {
+      "x": 560,
+      "y": 304
+    }
+  ],
+  "switches": [],
+  "doors": [],
+  "enemies": [
+    {
+      "x": 256,
+      "y": 400,
+      "r": 14,
+      "kind": "pop",
+      "alive": true,
+      "scored": false,
+      "vel": -60,
+      "minX": 128,
+      "maxX": 416
+    },
+    {
+      "x": 752,
+      "y": 400,
+      "r": 14,
+      "kind": "pop",
+      "alive": true,
+      "scored": false,
+      "vel": -60,
+      "minX": 624,
+      "maxX": 912
+    }
+  ],
+  "hint": "New level — edit this challenge.",
+  "difficulty": "easy",
+  "inSurvival": true,
+  "startY": 390
+}

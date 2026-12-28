@@ -1,0 +1,28 @@
+{
+  "name": "New Level",
+  "width": 960,
+  "startX": 64,
+  "finishX": 928,
+  "platforms": [
+    {
+      "x": 0,
+      "y": 416,
+      "w": 1184,
+      "h": 128
+    }
+  ],
+  "ceilings": [
+    {
+      "x": 288,
+      "y": 160,
+      "w": 272,
+      "h": 64
+    }
+  ],
+  "hazards": [],
+  "coins": [],
+  "switches": [],
+  "doors": [],
+  "enemies": [],
+  "hint": "New level — edit this challenge."
+}
