@@ -1,25 +1,18 @@
 {
-  "name": "extra level",
-  "width": 960,
+  "name": "Level-999",
+  "width": 1920,
   "startX": 64,
-  "finishX": 928,
+  "finishX": 1888,
   "platforms": [
     {
       "x": 0,
       "y": 416,
-      "w": 1168,
+      "w": 2016,
       "h": 128
     }
   ],
   "ceilings": [],
-  "hazards": [
-    {
-      "x": 224,
-      "y": 384,
-      "w": 592,
-      "h": 32
-    }
-  ],
+  "hazards": [],
   "coins": [],
   "switches": [],
   "doors": [],
