@@ -1,5 +1,5 @@
 {
-  "version": 33,
+  "version": 34,
   "levels": {
     "level-002": "47ef0674d997e8b5",
     "level-003": "3c9925c944625c55",
@@ -13,7 +13,6 @@
     "level-011": "a9c1746bdef545ee",
     "level-013": "2981132bc30afb7e",
     "level-014": "9fe6b1af85addb3c",
-    "level-015": "ec01df36df2ab7c4",
-    "level-999": "6018b8dc1ddb4e52"
+    "level-999": "ec01df36df2ab7c4"
   }
 }
