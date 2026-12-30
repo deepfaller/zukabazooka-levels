@@ -1,0 +1,136 @@
+{
+  "name": "Longplay",
+  "width": 2880,
+  "startX": 64,
+  "finishX": 2848,
+  "platforms": [
+    {
+      "x": 0,
+      "y": 416,
+      "w": 384,
+      "h": 128
+    },
+    {
+      "x": 480,
+      "y": 416,
+      "w": 2496,
+      "h": 128
+    },
+    {
+      "x": 1072,
+      "y": 224,
+      "w": 32,
+      "h": 192,
+      "move": {
+        "dx": 0,
+        "dy": -256,
+        "period": 3
+      }
+    },
+    {
+      "x": 1168,
+      "y": -32,
+      "w": 32,
+      "h": 192,
+      "move": {
+        "dx": 0,
+        "dy": 256,
+        "period": 3
+      }
+    },
+    {
+      "x": 1264,
+      "y": 224,
+      "w": 32,
+      "h": 192,
+      "move": {
+        "dx": 0,
+        "dy": -256,
+        "period": 3
+      }
+    },
+    {
+      "x": 1360,
+      "y": -32,
+      "w": 32,
+      "h": 192,
+      "move": {
+        "dx": 0,
+        "dy": 256,
+        "period": 3
+      }
+    }
+  ],
+  "ceilings": [],
+  "hazards": [],
+  "coins": [],
+  "switches": [],
+  "doors": [],
+  "enemies": [],
+  "hint": "New level — edit this challenge.",
+  "difficulty": "hard",
+  "inSurvival": true,
+  "autoPlay": true,
+  "autoPlayRun": {
+    "rev": "7edb8f79",
+    "physics": {
+      "grid": false,
+      "firmJump": true,
+      "flatShot": true
+    },
+    "inputs": [
+      [
+        6,
+        0
+      ],
+      [
+        148,
+        1
+      ],
+      [
+        152,
+        0
+      ],
+      [
+        245,
+        1
+      ],
+      [
+        250,
+        0
+      ],
+      [
+        296,
+        1
+      ],
+      [
+        307,
+        0
+      ],
+      [
+        473,
+        1
+      ],
+      [
+        518,
+        0
+      ],
+      [
+        578,
+        1
+      ],
+      [
+        581,
+        0
+      ],
+      [
+        596,
+        1
+      ],
+      [
+        601,
+        0
+      ]
+    ]
+  }
+}
